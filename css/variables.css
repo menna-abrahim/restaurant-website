@@ -1,0 +1,28 @@
+/* variables.css */
+:root {
+  /* Colors */
+  --primary-color: #d97706; /* A warm amber/orange for food */
+  --primary-dark: #b45309;
+  --secondary-color: #1f2937; /* Dark slate */
+  --text-dark: #374151;
+  --text-light: #9ca3af;
+  --bg-light: #f9fafb;
+  --bg-white: #ffffff;
+  --accent-color: #ef4444; /* Red for alerts or special items */
+
+  /* Typography */
+  --font-primary: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Playfair Display', serif;
+  
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 4rem;
+
+  /* Other */
+  --border-radius: 8px;
+  --transition-speed: 0.3s;
+  --box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
