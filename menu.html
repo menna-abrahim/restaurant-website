@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Savor</title>
+    <meta name="description" content="Explore our exquisite menu featuring a blend of traditional and modern culinary creations.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="index.html" class="logo">Savor.</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="reservation.html" class="btn btn-primary">Book a Table</a>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Page Header -->
+        <section class="page-header menu-header">
+            <div class="container text-center">
+                <h1 class="text-white">Our Menu</h1>
+                <p class="text-white">A curated selection of seasonal delights.</p>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="section menu-page" id="menu">
+            <div class="container">
+                <div class="menu-filters text-center">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="starters">Starters</button>
+                    <button class="filter-btn" data-filter="mains">Mains</button>
+                    <button class="filter-btn" data-filter="desserts">Desserts</button>
+                    <button class="filter-btn" data-filter="drinks">Drinks</button>
+                </div>
+
+                <div class="menu-grid">
+                    <!-- Starters -->
+                    <div class="menu-item" data-category="starters">
+                        <div class="menu-item-info">
+                            <h3>Bruschetta</h3>
+                            <p>Toasted ciabatta, vine tomatoes, basil, balsamic glaze.</p>
+                        </div>
+                        <div class="menu-item-price">$12</div>
+                    </div>
+                    <div class="menu-item" data-category="starters">
+                        <div class="menu-item-info">
+                            <h3>Crispy Calamari</h3>
+                            <p>Lightly dusted, lemon aioli, marinara dipping sauce.</p>
+                        </div>
+                        <div class="menu-item-price">$16</div>
+                    </div>
+
+                    <!-- Mains -->
+                    <div class="menu-item" data-category="mains">
+                        <div class="menu-item-info">
+                            <h3>Truffle Mushroom Pasta</h3>
+                            <p>Handmade tagliatelle, wild mushrooms, black truffle shavings, parmesan cream.</p>
+                        </div>
+                        <div class="menu-item-price">$28</div>
+                    </div>
+                    <div class="menu-item" data-category="mains">
+                        <div class="menu-item-info">
+                            <h3>Pan-Seared Salmon</h3>
+                            <p>Atlantic salmon, asparagus, lemon butter caper sauce, herb quinoa.</p>
+                        </div>
+                        <div class="menu-item-price">$32</div>
+                    </div>
+                    <div class="menu-item" data-category="mains">
+                        <div class="menu-item-info">
+                            <h3>Wagyu Ribeye</h3>
+                            <p>12oz grass-fed beef, roasted root vegetables, red wine jus.</p>
+                        </div>
+                        <div class="menu-item-price">$55</div>
+                    </div>
+
+                    <!-- Desserts -->
+                    <div class="menu-item" data-category="desserts">
+                        <div class="menu-item-info">
+                            <h3>Chocolate Lava Cake</h3>
+                            <p>Warm molten center, vanilla bean ice cream, raspberry coulis.</p>
+                        </div>
+                        <div class="menu-item-price">$14</div>
+                    </div>
+                    <div class="menu-item" data-category="desserts">
+                        <div class="menu-item-info">
+                            <h3>Tiramisu</h3>
+                            <p>Espresso soaked ladyfingers, mascarpone cream, cocoa powder.</p>
+                        </div>
+                        <div class="menu-item-price">$12</div>
+                    </div>
+
+                    <!-- Drinks -->
+                    <div class="menu-item" data-category="drinks">
+                        <div class="menu-item-info">
+                            <h3>Artisan Cocktails</h3>
+                            <p>Ask about our seasonal rotating selection.</p>
+                        </div>
+                        <div class="menu-item-price">$15</div>
+                    </div>
+                    <div class="menu-item" data-category="drinks">
+                        <div class="menu-item-info">
+                            <h3>Wine Pairings</h3>
+                            <p>Sommelier selected glass pairings for your meal.</p>
+                        </div>
+                        <div class="menu-item-price">$12+</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <h3>Savor.</h3>
+                <p>Experience the finest dining in town. Our chefs create culinary masterpieces using only the freshest, locally sourced ingredients.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="menu.html">Our Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p>123 Culinary Blvd, Food City, FC 12345</p>
+                <p>Phone: (555) 123-4567</p>
+                <p>Email: info@savor.com</p>
+            </div>
+            <div class="footer-hours">
+                <h4>Opening Hours</h4>
+                <p>Mon - Fri: 11:00 AM - 10:00 PM</p>
+                <p>Sat - Sun: 10:00 AM - 11:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Savor Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/menu.js"></script>
+</body>
+</html>
