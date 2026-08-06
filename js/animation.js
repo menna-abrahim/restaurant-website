@@ -4,13 +4,15 @@ document.addEventListener('DOMContentLoaded', () => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 entry.target.classList.add('show-on-scroll');
+                observer.unobserve(entry.target);
             }
         });
     }, {
-        threshold: 0.1
+        threshold: 0,
+        rootMargin: '0px 0px -50px 0px'
     });
 
-    const hiddenElements = document.querySelectorAll('.section, .menu-item, .featured-card');
+    const hiddenElements = document.querySelectorAll('.featured-card, .testimonial-card, .menu-item, .about-text');
     hiddenElements.forEach(el => {
         el.classList.add('hidden-on-scroll');
         observer.observe(el);
